@@ -1,0 +1,44 @@
+{
+ "axes": [
+  "task",
+  "method_family",
+  "datasets",
+  "language_or_domain"
+ ],
+ "per_axis": {
+  "task": {
+   "multi-hop question answering": 2,
+   "question answering over temporal knowledge graphs": 1,
+   "textual multi-hop reasoning": 1,
+   "temporal question answering": 1,
+   "multi-hop reasoning question answering": 1
+  },
+  "method_family": {
+   "unspecified": 6
+  },
+  "datasets": {
+   "hotpotqa": 2,
+   "new benchmark for question answering over temporal kgs": 1,
+   "cronquestions": 1,
+   "113k wikipedia-based question-answer pairs": 1,
+   "qangaroo wikihop": 1
+  },
+  "language_or_domain": {
+   "natural language processing": 1,
+   "temporal knowledge graphs": 1,
+   "nlp": 1,
+   "temporal question answering": 1,
+   "wikipedia": 1,
+   "question answering": 1
+  }
+ },
+ "cells": {
+  "multi-hop question answering || unspecified || hotpotqa || natural language processing": 1,
+  "question answering over temporal knowledge graphs || unspecified || new benchmark for question answering over temporal kgs || temporal knowledge graphs": 1,
+  "textual multi-hop reasoning || unspecified || hotpotqa || nlp": 1,
+  "temporal question answering || unspecified || cronquestions || temporal question answering": 1,
+  "multi-hop question answering || unspecified || 113k wikipedia-based question-answer pairs || wikipedia": 1,
+  "multi-hop reasoning question answering || unspecified || qangaroo wikihop || question answering": 1
+ },
+ "n_papers": 6
+}

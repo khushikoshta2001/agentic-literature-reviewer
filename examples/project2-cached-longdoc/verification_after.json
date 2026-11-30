@@ -1,0 +1,96 @@
+{
+ "n_citations": 5,
+ "citation_existence_rate": 1.0,
+ "n_claims": 5,
+ "claim_grounding_rate": 1.0,
+ "rounds": 1,
+ "citations": [
+  {
+   "key": "pilault2020extractive",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in openalex",
+   "title": "On Extractive and Abstractive Neural Document Summarization with Transformer Language Models"
+  },
+  {
+   "key": "huang2021efficient",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in openalex",
+   "title": "Efficient Attentions for Long Document Summarization"
+  },
+  {
+   "key": "dao2022flashattention",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in openalex",
+   "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
+  },
+  {
+   "key": "kim2022learned",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in openalex",
+   "title": "Learned Token Pruning for Transformers"
+  },
+  {
+   "key": "kwon2022fast",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in openalex",
+   "title": "A Fast Post-Training Pruning Framework for Transformers"
+  }
+ ],
+ "claims": [
+  {
+   "sentence": "* **Neural Abstractive Summarization**: [pilault2020extractive] proposes a neural abstractive summarization approach that produces more abstractive summaries and achieves higher ROUGE scores.",
+   "citation_keys": [
+    "pilault2020extractive"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "We also show that this approach produces more abstractive summaries compared to prior work that employs a copy mechanism while still achieving higher ROUGE scores.",
+   "reason": "The paper states that the approach produces more abstractive summaries and achieves higher ROUGE scores."
+  },
+  {
+   "sentence": "* **Efficient Attentions**: [huang2021efficient] introduces a new attention mechanism called Hepos, which reduces the computational and memory complexities of self-attention.",
+   "citation_keys": [
+    "huang2021efficient"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "The quadratic computational and memory complexities of large Transformers have limited their scalability for long document summarization.",
+   "reason": "The paper introduces Hepos, a novel efficient encoder-decoder attention with head-wise positional strides to effectively pinpoint salient information from the source."
+  },
+  {
+   "sentence": "* **FlashAttention**: [dao2022flashattention] proposes a fast and memory-efficient exact attention mechanism called FlashAttention, which reduces the computational cost of self-attention.",
+   "citation_keys": [
+    "dao2022flashattention"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "FlashAttention trains Transformers faster than existing baselines: 15% end-to-end wall-clock speedup on BERT-large (seq. length 512) compared to the MLPerf 1.1 training speed record, 3$\times$ speedup on GPT-2 (seq. length 1K), and 2.4$\times$ speedup on long-range arena (seq. length 1K-4K).",
+   "reason": "FlashAttention trains Transformers faster than existing baselines"
+  },
+  {
+   "sentence": "* **Learned Token Pruning**: [kim2022learned] introduces a learned token pruning approach called LTP, which outperforms prior state-of-the-art token pruning methods by up to 2.5% higher accuracy.",
+   "citation_keys": [
+    "kim2022learned"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "We extensively test the performance of LTP on GLUE and SQuAD tasks and show that our method outperforms the prior state-of-the-art token pruning methods by up to \u223d2.5% higher accuracy with the same amount of FLOPs.",
+   "reason": "Our threshold-based method allows the length of the pruned sequence to vary adaptively based on the input sequence, and avoids algorithmically expensive operations such as top-k token selection."
+  },
+  {
+   "sentence": "* **Fast Post-Training Pruning**: [kwon2022fast] proposes a fast post-training pruning framework that reduces the computational cost of transformer models by up to 2.0x.",
+   "citation_keys": [
+    "kwon2022fast"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "To retain high accuracy without retraining, we introduce three novel techniques: (i) a lightweight mask search algorithm that finds which heads and filters to prune based on the Fisher information; (ii) mask rearrangement that complements the search algorithm; and (iii) mask tuning that reconstructs the output activations for each layer.",
+   "reason": "Importantly, our framework achieves up to 2.0x reduction in FLOPs and 1.56x speedup in inference latency, while maintaining < 1% loss in accuracy."
+  }
+ ]
+}

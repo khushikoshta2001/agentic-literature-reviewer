@@ -1,0 +1,12 @@
+topic,condition,mode,n_papers_read,n_gaps,n_citations,citation_existence_before,citation_existence_after,n_claims,claim_grounding_before,claim_grounding_after,repair_rounds
+hallucination-detection-and-mitigation-in-large-language-mod,full,multi_agent,25.0,6.0,16,1.0,1.0,17.0,0.7647,0.9,2.0
+memory-efficient-training-of-transformers-for-long-document-,full,multi_agent,24.0,6.0,23,1.0,1.0,26.0,0.5,0.7241,2.0
+memory-efficient-training-of-transformers-for-long-document-,no_falsifier,multi_agent,24.0,6.0,23,1.0,1.0,26.0,0.5,0.7241,2.0
+memory-efficient-training-of-transformers-for-long-document-,no_verifier,multi_agent,24.0,6.0,23,1.0,,,,,0.0
+memory-efficient-training-of-transformers-for-long-document-,single_agent,single_agent,,,7,0.4286,,,,,
+parameter-efficient-fine-tuning-of-large-language-models,full,multi_agent,20.0,6.0,7,0.1429,0.1429,8.0,0.875,0.7778,2.0
+retrieval-augmented-generation-for-knowledge-intensive-nlp,full,multi_agent,20.0,6.0,17,1.0,1.0,20.0,0.9,1.0,2.0
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,full,multi_agent,24.0,6.0,13,1.0,1.0,13.0,0.5385,0.7143,2.0
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_falsifier,multi_agent,24.0,6.0,13,1.0,1.0,13.0,0.5385,0.7143,2.0
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_verifier,multi_agent,24.0,6.0,13,1.0,,,,,0.0
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,single_agent,single_agent,,,6,0.0,,,,,

@@ -1,0 +1,156 @@
+{
+ "n_citations": 6,
+ "citation_existence_rate": 1.0,
+ "n_claims": 10,
+ "claim_grounding_rate": 0.8,
+ "rounds": 0,
+ "citations": [
+  {
+   "key": "fang2020hierarchical",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Hierarchical Graph Network for Multi-hop Question Answering"
+  },
+  {
+   "key": "shao2020graph",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Is Graph Structure Necessary for Multi-hop Question Answering?"
+  },
+  {
+   "key": "yang2018hotpotqa",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering"
+  },
+  {
+   "key": "cao2019directional",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "BAG: Bi-directional Attention Entity Graph Convolutional Network for Multi-hop Reasoning Question Answering"
+  },
+  {
+   "key": "shang2022improving",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Improving Time Sensitivity for Question Answering over Temporal Knowledge Graphs"
+  },
+  {
+   "key": "xue2024question",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Question Calibration and Multi-Hop Modeling for Temporal Question Answering"
+  }
+ ],
+ "claims": [
+  {
+   "sentence": "* [fang2020hierarchical] proposes a Hierarchical Graph Network (HGN) for multi-hop question answering, which achieves state-of-the-art performance on the HotpotQA dataset.",
+   "citation_keys": [
+    "fang2020hierarchical"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Experiments on the HotpotQA benchmark demonstrate that the proposed model achieves new state of the art, outperforming existing multi-hop QA approaches.",
+   "reason": "new state of the art, outperforming existing multi-hop QA approaches"
+  },
+  {
+   "sentence": "* [shao2020graph] challenges the necessity of graph structure in multi-hop question answering, proposing a Graph Attention model that achieves competitive performance on the HotpotQA dataset.",
+   "citation_keys": [
+    "shao2020graph"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Graph structure and adjacency matrix are task-related prior knowledge, and graph-attention can be considered as a special case of self-attention.",
+   "reason": "The text states that graph structure may not be necessary for textual multi-hop reasoning, and that graph-attention can be replaced by self-attention or Transformers."
+  },
+  {
+   "sentence": "* [yang2018hotpotqa] introduces the HotpotQA dataset, which provides a challenging benchmark for multi-hop question answering.",
+   "citation_keys": [
+    "yang2018hotpotqa"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "We show that HotpotQA is challenging for the latest QA systems, and the supporting facts enable models to improve performance and make explainable predictions.",
+   "reason": "claims HotpotQA provides a challenging benchmark for multi-hop question answering"
+  },
+  {
+   "sentence": "* [cao2019directional] proposes a Bi-directional Attention Entity Graph Convolutional Network (BAG) for multi-hop reasoning question answering, which achieves state-of-the-art accuracy performance on the QAngaroo WIKIHOP dataset.",
+   "citation_keys": [
+    "cao2019directional"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Experimental evaluation shows BAG achieves state-of-the-art accuracy performance on the QAngaroo WIKIHOP dataset.",
+   "reason": "Experimental results demonstrate that BAG achieves state-of-the-art performance on the WIKIHOP dataset."
+  },
+  {
+   "sentence": "* [shang2022improving] proposes a Time-sensitive question answering (TSQA) framework for question answering over temporal knowledge graphs, which significantly outperforms the previous state of the art.",
+   "citation_keys": [
+    "shang2022improving"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "With the help of techniques to reduce the search space for potential answers, TSQA significantly outperforms the previous state of the art on a new benchmark for question answering over temporal KGs, especially achieving a 32% (absolute) error reduction on complex questions that require multiple steps of reasoning over facts in the temporal KG.",
+   "reason": "The text states that TSQA significantly outperforms the previous state of the art, achieving a 32% error reduction on complex questions."
+  },
+  {
+   "sentence": "* [xue2024question] proposes a Question Calibration and Multi-Hop Modeling (QC-MHM) framework for temporal question answering, which achieves better performance than state-of-the-art models on the CronQuestions dataset.",
+   "citation_keys": [
+    "xue2024question"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Notably, the Hits@1 and Hits@10 results of QC-MHM on the CronQuestions dataset\u2019s complex questions are absolutely improved by 5.1% and 1.2% compared to the best-performing baseline.",
+   "reason": "The text states that the proposed model achieves better performance than the state-of-the-art models on the CronQuestions dataset."
+  },
+  {
+   "sentence": "However, [shao2020graph] challenges the necessity of graph structure, suggesting that graph structure may not be necessary for textual multi-hop reasoning.",
+   "citation_keys": [
+    "shao2020graph"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Graph structure and adjacency matrix are task-related prior knowledge, and graph-attention can be considered as a special case of self-attention.",
+   "reason": "The paper states that graph structure may not be necessary for textual multi-hop reasoning"
+  },
+  {
+   "sentence": "In contrast, [fang2020hierarchical] and [cao2019directional] propose graph-based models that achieve state-of-the-art performance on multi-hop question answering tasks.",
+   "citation_keys": [
+    "fang2020hierarchical",
+    "cao2019directional"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Experiments on the HotpotQA benchmark demonstrate that the proposed model achieves new state of the art, outperforming existing multi-hop QA approaches.",
+   "reason": "The cited paper text states that the proposed model achieves new state of the art performance on the HotpotQA benchmark, which directly supports the claim."
+  },
+  {
+   "sentence": "For temporal question answering, [shang2022improving] and [xue2024question] propose frameworks that effectively incorporate temporal information into question answering.",
+   "citation_keys": [
+    "shang2022improving",
+    "xue2024question"
+   ],
+   "label": "unsupported",
+   "score": null,
+   "evidence_span": null,
+   "reason": "The text does not mention frameworks that effectively incorporate temporal information into question answering."
+  },
+  {
+   "sentence": "While [shang2022improving] and [xue2024question] propose frameworks for temporal question answering, they do not explicitly address the incorporation of temporal information from news articles.",
+   "citation_keys": [
+    "shang2022improving",
+    "xue2024question"
+   ],
+   "label": "unsupported",
+   "score": null,
+   "evidence_span": null,
+   "reason": "Neither [shang2022improving] nor [xue2024question] explicitly address the incorporation of temporal information from news articles."
+  }
+ ]
+}

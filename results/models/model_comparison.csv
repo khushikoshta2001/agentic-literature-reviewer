@@ -1,0 +1,4 @@
+model,setup,n_runs,n_topics_full,papers_read_per_full_run,multiagent_citations,multiagent_citations_verified,single_agent_citations,single_agent_citations_verified,claims_before_total,claims_after_total,grounding_before_mean,grounding_after_mean,gaps_full,gaps_supported,gaps_partially_addressed,gaps_refuted,gaps_supported_with_no_counter_papers,counter_papers_per_gap,multiagent_existence_rate,single_agent_existence_rate,claims_deleted_by_verifier,structured_calls,retry_rate,failure_rate
+llama3.2:3b,"reduced budget, CPU, LLM-judge grounding",8,2,6.0,12,12,14,1,16,13,0.817,1.0,4,0,0,4,0,6.0,1.0,0.071,3,182,0.0385,0.0
+llama3.1:8b,"designed budget, A100, NLI grounding",11,5,22.6,76,70,13,3,84,92,0.716,0.823,30,17,0,13,13,3.3,0.921,0.231,-8,562,0.0267,0.0214
+qwen3:14b,"designed budget, A100, NLI grounding",11,5,25.0,105,105,0,0,125,108,0.501,0.764,30,16,1,13,5,4.1,1.0,,17,613,0.0,0.0

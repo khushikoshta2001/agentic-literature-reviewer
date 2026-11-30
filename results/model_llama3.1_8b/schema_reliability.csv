@@ -1,0 +1,12 @@
+topic,condition,model,n_structured_calls,n_needed_a_retry,retry_rate,n_failed_after_retries,failure_rate,n_papers_with_no_text,n_api_failures
+hallucination-detection-and-mitigation-in-large-language-mod,full,llama3.1:8b,83,0,0.0,0,0.0,0,9
+memory-efficient-training-of-transformers-for-long-document-,full,llama3.1:8b,96,1,0.0104,2,0.0208,0,12
+memory-efficient-training-of-transformers-for-long-document-,no_falsifier,llama3.1:8b,33,1,0.0303,2,0.0606,0,12
+memory-efficient-training-of-transformers-for-long-document-,no_verifier,llama3.1:8b,75,1,0.0133,2,0.0267,0,12
+memory-efficient-training-of-transformers-for-long-document-,single_agent,llama3.1:8b,0,0,,0,,0,8
+parameter-efficient-fine-tuning-of-large-language-models,full,llama3.1:8b,41,0,0.0,0,0.0,0,13
+retrieval-augmented-generation-for-knowledge-intensive-nlp,full,llama3.1:8b,41,0,0.0,0,0.0,1,14
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,full,llama3.1:8b,85,4,0.0471,2,0.0235,3,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_falsifier,llama3.1:8b,30,4,0.1333,2,0.0667,3,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_verifier,llama3.1:8b,78,4,0.0513,2,0.0256,3,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,single_agent,llama3.1:8b,0,0,,0,,0,4

@@ -1,0 +1,2 @@
+multiagent_citations_total,multiagent_citations_verified_total,single_agent_citations_total,single_agent_citations_verified_total,structured_calls_total,retries_total,unrecoverable_failures_total,api_failures_min,api_failures_max,gaps_in_full_condition,gaps_refuted_in_full
+105,105,0,0,613,0,0,0,16,30,13

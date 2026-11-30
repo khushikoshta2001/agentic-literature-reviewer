@@ -1,0 +1,5 @@
+,citation_existence_after,citation_existence_after,citation_existence_before,citation_existence_before,citation_existence_before,citation_existence_before,claim_grounding_after,claim_grounding_after,claim_grounding_before,claim_grounding_before,n_gaps,n_gaps,n_gaps
+condition,full,no_falsifier,full,no_falsifier,no_verifier,single_agent,full,no_falsifier,full,no_falsifier,full,no_falsifier,no_verifier
+topic,,,,,,,,,,,,,
+memory-efficient-training-of-transformers-for-long-document-,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,0.8333,0.8333,2.0,2.0,2.0
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,1.0,1.0,1.0,1.0,1.0,0.1429,1.0,1.0,0.8,0.875,2.0,2.0,2.0

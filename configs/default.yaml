@@ -1,0 +1,58 @@
+cache_dir: cache
+embedder: BAAI/bge-base-en-v1.5
+embedder_device: auto        # auto | cuda | cpu. `auto` uses the GPU only if `embedder_min_free_mib` is free
+embedder_min_free_mib: 1200
+sources: [semanticscholar, arxiv, openalex]
+
+llm:
+  backend: ollama            # or `openai` for any OpenAI-compatible endpoint (see .env.example)
+  # llama3.1:8b (4.9 GB) rather than qwen3:14b (9.3 GB): this GPU is shared and only ~6.6 GB was free.
+  # Any Ollama model works; the model used is recorded in each run's trace.json.
+  model: llama3.1:8b
+  temperature: 0.0
+  num_ctx: 16384
+  num_predict: 2048
+  seed: 0
+  max_retries: 3
+
+pipeline:
+  n_queries: 10
+  limit_per_query: 20
+  top_k_papers: 25
+  top_venue_only: false
+  use_fulltext: true
+  max_gaps: 6
+  grounding_backend: nli     # nli | llm
+  nli_threshold: 0.5
+  nli_model: cross-encoder/nli-deberta-v3-base
+  max_repair_rounds: 2
+  check_apis: true
+  seed: 13
+
+# Topics that get the FULL ablation set (all four conditions). These are this collection's own Projects 1
+# and 2, which also become the worked examples in examples/. Four conditions each is the minimum needed to
+# answer "what do the verifier and the falsifier change?", which is this project's question.
+topics:
+  - "time-aware graph retrieval-augmented generation for multi-hop news question answering"
+  - "memory-efficient training of transformers for long document summarization"
+
+# Topics that get the `full` condition only, for the retrieval-coverage metric: each has a published survey
+# whose reference list can be compared against what the retriever found (see scripts/survey_coverage.py).
+# Kept separate from `topics` because running four conditions on all of them does not fit the compute
+# budget of one shared GPU, and coverage does not need the ablations.
+coverage_topics:
+  - "retrieval-augmented generation for knowledge-intensive NLP"
+  - "hallucination detection and mitigation in large language models"
+  - "parameter-efficient fine-tuning of large language models"
+
+smoke:
+  topics: ["entity graph retrieval for news question answering"]
+  pipeline:
+    n_queries: 4
+    limit_per_query: 5
+    top_k_papers: 4
+    max_gaps: 2
+    grounding_backend: llm   # the smoke test must not download an NLI model
+    use_fulltext: false
+    check_apis: true
+    max_repair_rounds: 1

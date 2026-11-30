@@ -1,0 +1,9 @@
+topic,condition,mode,n_papers_read,n_gaps,n_citations,citation_existence_before,citation_existence_after,n_claims,claim_grounding_before,claim_grounding_after,repair_rounds
+memory-efficient-training-of-transformers-for-long-document-,full,multi_agent,6.0,2.0,6,1.0,1.0,6.0,0.8333,1.0,1.0
+memory-efficient-training-of-transformers-for-long-document-,no_falsifier,multi_agent,6.0,2.0,6,1.0,1.0,6.0,0.8333,1.0,1.0
+memory-efficient-training-of-transformers-for-long-document-,no_verifier,multi_agent,6.0,2.0,6,1.0,,,,,0.0
+memory-efficient-training-of-transformers-for-long-document-,single_agent,single_agent,,,7,0.0,,,,,
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,full,multi_agent,6.0,2.0,6,1.0,1.0,10.0,0.8,1.0,1.0
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_falsifier,multi_agent,6.0,2.0,6,1.0,1.0,8.0,0.875,1.0,1.0
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_verifier,multi_agent,6.0,2.0,6,1.0,,,,,0.0
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,single_agent,single_agent,,,7,0.1429,,,,,

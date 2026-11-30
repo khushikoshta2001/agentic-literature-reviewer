@@ -1,0 +1,82 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3851.54it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+23:25:25 time-aware-graph-retrieval-augmented-generation-for-multi-ho/full: starting
+23:32:07 time-aware-graph-retrieval-augmented-generation-for-multi-ho/full: {"verification": {"before": {"n_citations": 6, "citation_existence_rate": 1.0, "n_claims": 10, "claim_grounding_rate": 0.8}, "after": {"n_citations": 6, "citation_existence_rate": 1.0, "n_claims": 8, "claim_grounding_rate": 1.0}, "repair_rounds": 1}, "n_papers_read": 6, "n_gaps": 2, "gap_verdicts": {"refuted": 2}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5434.20it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+23:32:15 time-aware-graph-retrieval-augmented-generation-for-multi-ho/no_falsifier: starting
+23:37:40 time-aware-graph-retrieval-augmented-generation-for-multi-ho/no_falsifier: {"verification": {"before": {"n_citations": 6, "citation_existence_rate": 1.0, "n_claims": 8, "claim_grounding_rate": 0.875}, "after": {"n_citations": 6, "citation_existence_rate": 1.0, "n_claims": 7, "claim_grounding_rate": 1.0}, "repair_rounds": 1}, "n_papers_read": 6, "n_gaps": 2, "gap_verdicts": null}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4021.07it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+23:37:46 time-aware-graph-retrieval-augmented-generation-for-multi-ho/no_verifier: starting
+23:42:21 time-aware-graph-retrieval-augmented-generation-for-multi-ho/no_verifier: {"verification": {"before": {"n_citations": 6, "citation_existence_rate": 1.0}, "after": null, "repair_rounds": 0}, "n_papers_read": 6, "n_gaps": 2, "gap_verdicts": {"refuted": 2}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4538.87it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+23:42:28 time-aware-graph-retrieval-augmented-generation-for-multi-ho/single_agent: starting
+23:45:21 time-aware-graph-retrieval-augmented-generation-for-multi-ho/single_agent: {"citation_existence_rate": 0.0}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4129.64it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+23:45:27 memory-efficient-training-of-transformers-for-long-document-/full: starting
+23:56:35 memory-efficient-training-of-transformers-for-long-document-/full: {"verification": {"before": {"n_citations": 6, "citation_existence_rate": 1.0, "n_claims": 6, "claim_grounding_rate": 0.8333}, "after": {"n_citations": 5, "citation_existence_rate": 1.0, "n_claims": 5, "claim_grounding_rate": 1.0}, "repair_rounds": 1}, "n_papers_read": 6, "n_gaps": 2, "gap_verdicts": {"refuted": 2}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4041.71it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+23:56:41 memory-efficient-training-of-transformers-for-long-document-/no_falsifier: starting
+23:59:43 memory-efficient-training-of-transformers-for-long-document-/no_falsifier: {"verification": {"before": {"n_citations": 6, "citation_existence_rate": 1.0, "n_claims": 6, "claim_grounding_rate": 0.8333}, "after": {"n_citations": 5, "citation_existence_rate": 1.0, "n_claims": 5, "claim_grounding_rate": 1.0}, "repair_rounds": 1}, "n_papers_read": 6, "n_gaps": 2, "gap_verdicts": null}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3870.45it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+23:59:49 memory-efficient-training-of-transformers-for-long-document-/no_verifier: starting
+00:04:40 memory-efficient-training-of-transformers-for-long-document-/no_verifier: {"verification": {"before": {"n_citations": 6, "citation_existence_rate": 1.0}, "after": null, "repair_rounds": 0}, "n_papers_read": 6, "n_gaps": 2, "gap_verdicts": {"refuted": 2}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4098.74it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+00:04:46 memory-efficient-training-of-transformers-for-long-document-/single_agent: starting
+00:08:18 memory-efficient-training-of-transformers-for-long-document-/single_agent: {"citation_existence_rate": 0.0}
+00:08:18 wrote /home/iiti/khushi_phd/agentic-literature-reviewer/results/results.md
+00:08:18 done in 2583.3s

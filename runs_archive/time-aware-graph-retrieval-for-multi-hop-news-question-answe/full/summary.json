@@ -1,0 +1,111 @@
+{
+  "topic": "time-aware graph retrieval for multi-hop news question answering",
+  "settings": {
+    "topic": "time-aware graph retrieval for multi-hop news question answering",
+    "out_dir": "/home/iiti/khushi_phd/agentic-literature-reviewer/runs/time-aware-graph-retrieval-for-multi-hop-news-question-answe/full",
+    "n_queries": 4,
+    "limit_per_query": 8,
+    "top_k_papers": 6,
+    "top_venue_only": false,
+    "use_fulltext": false,
+    "max_gaps": 2,
+    "use_verifier": true,
+    "use_falsifier": true,
+    "single_agent": false,
+    "grounding_backend": "llm",
+    "nli_threshold": 0.5,
+    "nli_model": "cross-encoder/nli-deberta-v3-base",
+    "max_repair_rounds": 1,
+    "check_apis": true,
+    "seed": 13
+  },
+  "verification": {
+    "before": {
+      "n_citations": 6,
+      "citation_existence_rate": 1.0,
+      "n_claims": 12,
+      "claim_grounding_rate": 1.0
+    },
+    "after": {
+      "n_citations": 6,
+      "citation_existence_rate": 1.0,
+      "n_claims": 12,
+      "claim_grounding_rate": 1.0
+    },
+    "repair_rounds": 0
+  },
+  "mode": "multi_agent",
+  "n_sub_questions": 10,
+  "n_queries": 4,
+  "n_papers_ranked": 6,
+  "n_papers_read": 6,
+  "text_sources": {
+    "abstract": 6
+  },
+  "n_papers_without_text": 0,
+  "api_status": {
+    "semanticscholar": "3 consecutive failures (last: HTTP 429); skipped for the rest of this run",
+    "arxiv": "ok",
+    "openalex": "ok"
+  },
+  "n_clusters": 2,
+  "n_gaps": 2,
+  "gap_verdicts": {
+    "refuted": 2
+  },
+  "trace": {
+    "run_id": "5e4bb962a11e",
+    "n_steps": 110,
+    "total_seconds": 443.06,
+    "by_agent": {
+      "planner": {
+        "steps": 2,
+        "seconds": 0.0,
+        "retries": 0,
+        "errors": 0
+      },
+      "retriever": {
+        "steps": 16,
+        "seconds": 0.0,
+        "retries": 0,
+        "errors": 0
+      },
+      "api:semanticscholar": {
+        "steps": 5,
+        "seconds": 0.0,
+        "retries": 0,
+        "errors": 5
+      },
+      "reader": {
+        "steps": 7,
+        "seconds": 0.0,
+        "retries": 0,
+        "errors": 0
+      },
+      "synthesizer": {
+        "steps": 4,
+        "seconds": 48.67,
+        "retries": 0,
+        "errors": 0
+      },
+      "gap": {
+        "steps": 3,
+        "seconds": 22.32,
+        "retries": 0,
+        "errors": 0
+      },
+      "falsifier": {
+        "steps": 31,
+        "seconds": 171.36,
+        "retries": 0,
+        "errors": 0
+      },
+      "verifier": {
+        "steps": 42,
+        "seconds": 200.68,
+        "retries": 4,
+        "errors": 0
+      }
+    }
+  }
+}

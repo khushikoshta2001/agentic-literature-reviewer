@@ -1,0 +1,61 @@
+{
+ "axes": [
+  "task",
+  "method_family",
+  "datasets",
+  "language_or_domain"
+ ],
+ "per_axis": {
+  "task": {
+   "null": 4,
+   "long document summarization": 1,
+   "transformers training": 3,
+   "transformer models": 2,
+   "transformer pruning": 4,
+   "unspecified": 1
+  },
+  "method_family": {
+   "unspecified": 15
+  },
+  "datasets": {
+   "arxiv papers": 1,
+   "pubmed papers": 1,
+   "newsroom": 1,
+   "bigpatent": 1,
+   "govreport": 1,
+   "bert-large": 1,
+   "gpt-2": 1,
+   "long-range arena": 1,
+   "glue": 2,
+   "squad": 2,
+   "bert-base": 1,
+   "distilbert": 1,
+   "unspecified": 1
+  },
+  "language_or_domain": {
+   "null": 4,
+   "long document summarization": 1,
+   "natural language processing": 7,
+   "nlp": 2,
+   "unspecified": 1
+  }
+ },
+ "cells": {
+  "null || unspecified || arxiv papers || null": 1,
+  "null || unspecified || pubmed papers || null": 1,
+  "null || unspecified || newsroom || null": 1,
+  "null || unspecified || bigpatent || null": 1,
+  "long document summarization || unspecified || govreport || long document summarization": 1,
+  "transformers training || unspecified || bert-large || natural language processing": 1,
+  "transformers training || unspecified || gpt-2 || natural language processing": 1,
+  "transformers training || unspecified || long-range arena || natural language processing": 1,
+  "transformer models || unspecified || glue || nlp": 1,
+  "transformer models || unspecified || squad || nlp": 1,
+  "transformer pruning || unspecified || bert-base || natural language processing": 1,
+  "transformer pruning || unspecified || distilbert || natural language processing": 1,
+  "transformer pruning || unspecified || glue || natural language processing": 1,
+  "transformer pruning || unspecified || squad || natural language processing": 1,
+  "unspecified || unspecified || unspecified || unspecified": 1
+ },
+ "n_papers": 6
+}

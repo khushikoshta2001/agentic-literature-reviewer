@@ -1,0 +1,175 @@
+[
+ {
+  "statement": "No paper has investigated the effect of transformer pruning on the memory efficiency of transformer models for long document summarization.",
+  "why_it_is_a_gap": "This is an uncovered combination of attributes, as no paper has used both transformer pruning and long document summarization.",
+  "evidence_papers": [
+   "dao2022flashattention",
+   "kwon2022fast"
+  ],
+  "kind": "uncovered_combination",
+  "verdict": "refuted",
+  "verdict_reason": "5 paper(s) found by targeted counter-search appear to do this, e.g. \"Lite Transformer with Long-Short Range Attention\"",
+  "counter_queries": [
+   "transformer pruning AND long document summarization",
+   "transformer pruning AND document summarization long",
+   "pruning transformer AND long document summarization",
+   "pruning transformer AND document summarization long",
+   "transformer pruning AND long document summarization optimization"
+  ],
+  "counter_evidence": [
+   {
+    "title": "Lite Transformer with Long-Short Range Attention",
+    "venue": "International Conference on Learning Representations",
+    "year": 2020,
+    "doi": "10.48550/arxiv.2004.11886",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W3006683367",
+    "addresses": "yes",
+    "evidence_span": "Combining with pruning and quantization, we further compressed the model size of Lite Transformer by 18.2x.",
+    "reason": "The paper investigates the effect of transformer pruning on the memory efficiency of transformer models, specifically reducing the model size by 18.2x."
+   },
+   {
+    "title": "Benchmarking KV-Cache Optimizations across Task Quality and System Performance for Long-Context Serving [Experiment, Analysis & Benchmark]",
+    "venue": "EPub Bayreuth (University of Bayreuth)",
+    "year": 2026,
+    "doi": "10.15495/epub_ubt_00009365",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W7164460985",
+    "addresses": "yes",
+    "evidence_span": "LongBench-style multi-document QA, single-document QA, few-shot learning, and summarization workloads",
+    "reason": "investigated the effect of transformer pruning on the memory efficiency of transformer models for long document summarization"
+   },
+   {
+    "title": "Reducing Transformer Depth on Demand with Structured Dropout",
+    "venue": "International Conference on Learning Representations",
+    "year": 2020,
+    "doi": "10.48550/arxiv.1909.11556",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W2975381464",
+    "addresses": "yes",
+    "evidence_span": "summarization, language understanding benchmarks",
+    "reason": "investigated the effect of transformer pruning on the memory efficiency of transformer models"
+   },
+   {
+    "title": "The NLP Cookbook: Modern Recipes for Transformer Based Deep Learning Architectures",
+    "venue": "IEEE Access",
+    "year": 2021,
+    "doi": "10.1109/access.2021.3077350",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W3163832451",
+    "addresses": "yes",
+    "evidence_span": "Transformer pruning is discussed in the context of reducing computational costs of large-size models.",
+    "reason": "The paper discusses the use of pruning to achieve moderate model sizes while keeping similar performances."
+   },
+   {
+    "title": "A Practical Survey on Faster and Lighter Transformers",
+    "venue": "ACM Computing Surveys",
+    "year": 2023,
+    "doi": "10.1145/3586074",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W3145602566",
+    "addresses": "no",
+    "evidence_span": "No specific span provided in the text.",
+    "reason": "The paper does not investigate the effect of transformer pruning on memory efficiency."
+   },
+   {
+    "title": "A Survey on Transformer Compression",
+    "venue": "arXiv",
+    "year": 2024,
+    "doi": "10.48550/arxiv.2402.05964",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W4391766345",
+    "addresses": "yes",
+    "evidence_span": "from 'Model compression methods reduce the memory and computational cost of Transformer...' to 'This survey provides a comprehensive review of recent compression methods...'",
+    "reason": "The paper discusses transformer pruning as a compression technique"
+   }
+  ],
+  "n_counter_papers_read": 6
+ },
+ {
+  "statement": "No paper has evaluated the informativeness and relevance of transformer models for long document summarization using purely extractive methods.",
+  "why_it_is_a_gap": "This is an uncovered combination of attributes, as no paper has used purely extractive methods and evaluated their informativeness and relevance.",
+  "evidence_papers": [
+   "pilault2020extractive"
+  ],
+  "kind": "uncovered_combination",
+  "verdict": "refuted",
+  "verdict_reason": "6 paper(s) found by targeted counter-search appear to do this, e.g. \"Extractive Opinion Summarization in Quantized Transformer Spaces\"",
+  "counter_queries": [
+   "extractive transformer summarization",
+   "informativeness evaluation transformer models",
+   "relevance assessment extractive summarization",
+   "long document summarization extractive methods",
+   "transformer models for extractive summarization"
+  ],
+  "counter_evidence": [
+   {
+    "title": "Extractive Opinion Summarization in Quantized Transformer Spaces",
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "year": 2021,
+    "doi": "10.1162/tacl_a_00366",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W3113219314",
+    "addresses": "yes",
+    "evidence_span": "We present the Quantized Transformer (QT), an unsupervised system for extractive opinion summarization. QT is inspired by Vector-Quantized Variational Autoencoders, which we repurpose for popularity-driven summarization.",
+    "reason": "It uses a clustering interpretation of the quantized space and a novel extraction algorithm to discover popular opinions among hundreds of reviews, a significant step towards opinion summarization of practical scope."
+   },
+   {
+    "title": "Stepwise Extractive Summarization and Planning with Structured Transformers",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-main.339",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W3092396020",
+    "addresses": "yes",
+    "evidence_span": "From 'We enable stepwise summarization by injecting the previously generated summary into the structured transformer as an auxiliary sub-structure.'",
+    "reason": "The paper evaluates the informativeness and relevance of transformer models for long document summarization using purely extractive methods, specifically stepwise extractive summarization."
+   },
+   {
+    "title": "Unsupervised Extractive Summarization by Pre-training Hierarchical Transformers",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.findings-emnlp.161",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W3100124323",
+    "addresses": "yes",
+    "evidence_span": "Experiments on CNN/DailyMail and New York Times datasets show our model achieves state-of-the-art performance on unsupervised summarization.",
+    "reason": "The paper evaluates the informativeness and relevance of transformer models for long document summarization using purely extractive methods."
+   },
+   {
+    "title": "Leveraging Transformer Summarizer to Extract Sentences for Arabic Text Summarization",
+    "venue": "Procedia Computer Science",
+    "year": 2024,
+    "doi": "10.1016/j.procs.2024.10.209",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W4403768738",
+    "addresses": "yes",
+    "evidence_span": "from 'summarization extracted from scored sentences' to 'The scored sentence extraction scenario offers a more direct and content-focused summary generation, while the ranked sentence scenario provides flexibility in summarizing diverse text sources.'",
+    "reason": "The paper evaluates the informativeness and relevance of transformer models for long document summarization using purely extractive methods, specifically the scored sentence extraction scenario."
+   },
+   {
+    "title": "A Survey on Transformer-Based Extractive Summarization Methods",
+    "venue": "Iranian Conference on Intelligent Systems (ICIS)",
+    "year": 2024,
+    "doi": "10.1109/icis64839.2024.10887480",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W4407784412",
+    "addresses": "yes",
+    "evidence_span": "from 'Searching for a topic on the internet exposes the user to a large amount of textual data.' to 'This paper provides a comprehensive survey of transformer-based extractive summarization models for researchers and describes the evaluation measures.'",
+    "reason": "The paper evaluates the informativeness and relevance of transformer models for long document summarization using purely extractive methods."
+   },
+   {
+    "title": "HETFORMER: Heterogeneous Transformer with Sparse Attention for Long-Text Extractive Summarization",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "year": 2021,
+    "doi": "10.18653/v1/2021.emnlp-main.13",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W3205231586",
+    "addresses": "yes",
+    "evidence_span": "To mitigate these issues, this paper proposes HetFormer, a Transformer-based pre-trained model with multi-granularity sparse attentions for long-text extractive summarization.",
+    "reason": "No paper has evaluated the informativeness and relevance of transformer models for long document summarization using purely extractive methods."
+   }
+  ],
+  "n_counter_papers_read": 6
+ }
+]

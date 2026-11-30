@@ -1,0 +1,12 @@
+topic,condition,model,n_structured_calls,n_needed_a_retry,retry_rate,n_failed_after_retries,failure_rate,n_papers_with_no_text,n_api_failures
+hallucination-detection-and-mitigation-in-large-language-mod,full,qwen3:14b,80,0,0.0,0,0.0,0,9
+memory-efficient-training-of-transformers-for-long-document-,full,qwen3:14b,86,0,0.0,0,0.0,1,16
+memory-efficient-training-of-transformers-for-long-document-,no_falsifier,qwen3:14b,31,0,0.0,0,0.0,1,12
+memory-efficient-training-of-transformers-for-long-document-,no_verifier,qwen3:14b,69,0,0.0,0,0.0,1,9
+memory-efficient-training-of-transformers-for-long-document-,single_agent,qwen3:14b,0,0,,0,,0,0
+parameter-efficient-fine-tuning-of-large-language-models,full,qwen3:14b,88,0,0.0,0,0.0,0,13
+retrieval-augmented-generation-for-knowledge-intensive-nlp,full,qwen3:14b,72,0,0.0,0,0.0,0,13
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,full,qwen3:14b,87,0,0.0,0,0.0,6,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_falsifier,qwen3:14b,26,0,0.0,0,0.0,6,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_verifier,qwen3:14b,74,0,0.0,0,0.0,6,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,single_agent,qwen3:14b,0,0,,0,,0,0

@@ -1,0 +1,15 @@
+# Python 3.10. Pinned to the versions used for the reported runs.
+requests==2.33.1
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+sentence-transformers==5.5.1
+torch==2.11.0
+transformers==5.4.0
+PyYAML==6.0.3
+tqdm==4.67.3
+jsonschema==4.26.0
+pytest==9.2.0
+tabulate==0.10.0
+matplotlib==3.10.8

@@ -1,0 +1,8 @@
+,citation_existence_after,citation_existence_after,citation_existence_before,citation_existence_before,citation_existence_before,claim_grounding_after,claim_grounding_after,claim_grounding_before,claim_grounding_before,n_gaps,n_gaps,n_gaps
+condition,full,no_falsifier,full,no_falsifier,no_verifier,full,no_falsifier,full,no_falsifier,full,no_falsifier,no_verifier
+topic,,,,,,,,,,,,
+hallucination-detection-and-mitigation-in-large-language-mod,1.0,,1.0,,,0.7391,,0.5172,,6.0,,
+memory-efficient-training-of-transformers-for-long-document-,1.0,1.0,1.0,1.0,1.0,0.7407,0.7407,0.5556,0.5556,6.0,6.0,6.0
+parameter-efficient-fine-tuning-of-large-language-models,1.0,,1.0,,,0.6,,0.4118,,6.0,,
+retrieval-augmented-generation-for-knowledge-intensive-nlp,1.0,,1.0,,,1.0,,0.4444,,6.0,,
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,1.0,1.0,1.0,1.0,1.0,0.7391,0.7391,0.5769,0.5769,6.0,6.0,6.0

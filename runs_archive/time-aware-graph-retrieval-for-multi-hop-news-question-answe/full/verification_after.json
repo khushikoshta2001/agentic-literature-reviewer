@@ -1,0 +1,173 @@
+{
+ "n_citations": 6,
+ "citation_existence_rate": 1.0,
+ "n_claims": 12,
+ "claim_grounding_rate": 1.0,
+ "rounds": 0,
+ "citations": [
+  {
+   "key": "shang2022improving",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Improving Time Sensitivity for Question Answering over Temporal Knowledge Graphs"
+  },
+  {
+   "key": "xu2021dynamic",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Dynamic Semantic Graph Construction and Reasoning for Explainable Multi-hop Science Question Answering"
+  },
+  {
+   "key": "dong2023hierarchy",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in openalex",
+   "title": "Hierarchy-Aware Multi-Hop Question Answering over Knowledge Graphs"
+  },
+  {
+   "key": "xu2021exploiting",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Exploiting Reasoning Chains for Multi-hop Science Question Answering"
+  },
+  {
+   "key": "ghassel2025hierarchical",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Hierarchical Lexical Graph for Enhanced Multi-Hop Retrieval"
+  },
+  {
+   "key": "yan2026question",
+   "in_retrieved_set": true,
+   "api_verified": true,
+   "reason": "title and author(s) matched in arxiv",
+   "title": "Question-Adaptive Graph Learning for Multi-hop Retrieval Augmented Generation"
+  }
+ ],
+ "claims": [
+  {
+   "sentence": "[shang2022improving] proposed a time-sensitive question answering (TSQA) framework that incorporates temporal information from the knowledge graph to improve the accuracy of question answering.",
+   "citation_keys": [
+    "shang2022improving"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "With the help of techniques to reduce the search space for potential answers, TSQA significantly outperforms the previous state of the art on a new benchmark for question answering over temporal KGs, especially achieving a 32% (absolute) error reduction on complex questions that require multiple steps of reasoning over facts in the temporal KG.",
+   "reason": "The text states that TSQA outperforms the previous state of the art on a new benchmark, which implies that the proposed framework is supported by evidence."
+  },
+  {
+   "sentence": "[xu2021dynamic] proposed a dynamic semantic graph construction and reasoning framework for explainable multi-hop science question answering.",
+   "citation_keys": [
+    "xu2021dynamic"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "We propose a new framework to exploit more valid facts while obtaining explainability for multi-hop QA by dynamically constructing a semantic graph and reasoning over it.",
+   "reason": "We propose a new framework to exploit more valid facts while obtaining explainability for multi-hop QA by dynamically constructing a semantic graph and reasoning over it."
+  },
+  {
+   "sentence": "[dong2023hierarchy] proposed a hierarchy-aware multi-hop question answering framework that incorporates tree-like structures into the knowledge graph.",
+   "citation_keys": [
+    "dong2023hierarchy"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "e.g., mammals and animals, this feature is identically reflected in the hierarchical relations in KGs, e.g., a_type_of.",
+   "reason": "Therefore, we are motivated to explore comprehensive reasoning by the hierarchical structures in KGs to help understand questions."
+  },
+  {
+   "sentence": "[xu2021exploiting] proposed a chain-guided retriever-reader framework that exploits reasoning chains for multi-hop science question answering.",
+   "citation_keys": [
+    "xu2021exploiting"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "We propose a novel Chain Guided Retriever-reader (CGR) framework to model the reasoning chain for multi-hop Science Question Answering.",
+   "reason": "Our framework is capable of performing explainable reasoning without the need of any corpus-specific annotations, such as the ground-truth reasoning chain, or human-annotated entity mentions."
+  },
+  {
+   "sentence": "[ghassel2025hierarchical] proposed a hierarchical lexical graph for enhanced multi-hop retrieval that incorporates lexical relationships into the knowledge graph.",
+   "citation_keys": [
+    "ghassel2025hierarchical"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "On top of HLG we build two complementary, plug-and-play retrievers: StatementGraphRAG, which performs fine-grained entity-aware beam search over propositions for high-precision factoid questions, and TopicGraphRAG, which selects coarse topics before expanding along entity links to supply broad yet relevant context for exploratory queries.",
+   "reason": "the text states that the Hierarchical Lexical Graph (HLG) incorporates lexical relationships into the knowledge graph"
+  },
+  {
+   "sentence": "[yan2026question] proposed a question-adaptive graph learning framework for multi-hop retrieval augmented generation.",
+   "citation_keys": [
+    "yan2026question"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Based on this, we design a Question-Adaptive Graph Neural Network (Quest-GNN) for representation learning on the Multi-L KG. Quest-GNN employs intra/inter-level message passing mechanisms, and in each message passing the information aggregation is guided by the question, which not only facilitates multi-granular information aggregation but also significantly reduces the impact of noise.",
+   "reason": "The cited paper proposes a novel graph representation learning framework for multi-hop question retrieval, addressing the limitations of existing methods in understanding complex semantic structures and reducing the impact of irrelevant noise."
+  },
+  {
+   "sentence": "[shang2022improving] and Dong et al.",
+   "citation_keys": [
+    "shang2022improving"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "With the help of techniques to reduce the search space for potential answers, TSQA significantly outperforms the previous state of the art on a new benchmark for question answering over temporal KGs, especially achieving a 32% (absolute) error reduction on complex questions that require multiple steps of reasoning over facts in the temporal KG.",
+   "reason": "The text states that TSQA outperforms the previous state of the art on a new benchmark, which implies that the claim is supported by the evidence."
+  },
+  {
+   "sentence": "[dong2023hierarchy] propose frameworks that incorporate temporal information from the knowledge graph, while Xu et al.",
+   "citation_keys": [
+    "dong2023hierarchy"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "While question concepts ubiquitously present hyponymy at the semantic level, e.g., mammals and animals, this feature is identically reflected in the hierarchical relations in KGs, e.g., a_type_of.",
+   "reason": "The entire learning is conducted in Hyperbolic space, inspired by its advantages of embedding hierarchical structures."
+  },
+  {
+   "sentence": "[xu2021dynamic] and Xu et al.",
+   "citation_keys": [
+    "xu2021dynamic"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Knowledge retrieval and reasoning are two key stages in multi-hop question answering (QA) at web scale.",
+   "reason": "and Xu et al."
+  },
+  {
+   "sentence": "[xu2021exploiting] propose frameworks that exploit reasoning chains and dynamic semantic graph construction, respectively.",
+   "citation_keys": [
+    "xu2021exploiting"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "We propose a novel Chain Guided Retriever-reader (CGR) framework to model the reasoning chain for multi-hop Science Question Answering.",
+   "reason": "propose frameworks that exploit reasoning chains and dynamic semantic graph construction, respectively."
+  },
+  {
+   "sentence": "[ghassel2025hierarchical] and Yan et al.",
+   "citation_keys": [
+    "ghassel2025hierarchical"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Extensive experiments across five datasets demonstrate that our methods outperform naive chunk-based RAG, achieving an average relative improvement of 23.1% in retrieval recall and correctness.",
+   "reason": "existing benchmarks lack the complexity required to rigorously evaluate multi-hop summarization systems"
+  },
+  {
+   "sentence": "[yan2026question] propose frameworks that incorporate lexical relationships and question-adaptive graph learning, respectively.",
+   "citation_keys": [
+    "yan2026question"
+   ],
+   "label": "supported",
+   "score": null,
+   "evidence_span": "Based on this, we design a Question-Adaptive Graph Neural Network (Quest-GNN) for representation learning on the Multi-L KG. Quest-GNN employs intra/inter-level message passing mechanisms, and in each message passing the information aggregation is guided by the question, which not only facilitates multi-granular information aggregation but also significantly reduces the impact of noise.",
+   "reason": "The cited paper proposes a novel graph representation learning framework for multi-hop question retrieval, which incorporates lexical relationships and question-adaptive graph learning, respectively."
+  }
+ ]
+}

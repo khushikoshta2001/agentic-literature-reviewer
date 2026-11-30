@@ -1,0 +1,46 @@
+{
+ "axes": [
+  "task",
+  "method_family",
+  "datasets",
+  "language_or_domain"
+ ],
+ "per_axis": {
+  "task": {
+   "question answering over temporal knowledge graphs": 1,
+   "multi-hop question answering (qa)": 2,
+   "multi-hop question answering": 1,
+   "multi-hop retrieval": 1,
+   "multi-hop question retrieval": 1,
+   "multi-hop science question answering": 2
+  },
+  "method_family": {
+   "unspecified": 8
+  },
+  "datasets": {
+   "new benchmark for question answering over temporal kgs": 1,
+   "openbookqa": 3,
+   "arc-challenge": 2,
+   "synthetic dataset generation pipeline": 1,
+   "null": 1
+  },
+  "language_or_domain": {
+   "temporal knowledge graphs": 1,
+   "science": 4,
+   "question answering": 1,
+   "natural language processing": 1,
+   "null": 1
+  }
+ },
+ "cells": {
+  "question answering over temporal knowledge graphs || unspecified || new benchmark for question answering over temporal kgs || temporal knowledge graphs": 1,
+  "multi-hop question answering (qa) || unspecified || openbookqa || science": 1,
+  "multi-hop question answering (qa) || unspecified || arc-challenge || science": 1,
+  "multi-hop question answering || unspecified || openbookqa || question answering": 1,
+  "multi-hop retrieval || unspecified || synthetic dataset generation pipeline || natural language processing": 1,
+  "multi-hop question retrieval || unspecified || null || null": 1,
+  "multi-hop science question answering || unspecified || openbookqa || science": 1,
+  "multi-hop science question answering || unspecified || arc-challenge || science": 1
+ },
+ "n_papers": 6
+}

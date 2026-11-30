@@ -1,0 +1,9 @@
+topic,condition,model,n_structured_calls,n_needed_a_retry,retry_rate,n_failed_after_retries,failure_rate,n_papers_with_no_text,n_api_failures
+memory-efficient-training-of-transformers-for-long-document-,full,llama3.2:3b,38,0,0.0,0,0.0,1,9
+memory-efficient-training-of-transformers-for-long-document-,no_falsifier,llama3.2:3b,20,0,0.0,0,0.0,1,4
+memory-efficient-training-of-transformers-for-long-document-,no_verifier,llama3.2:3b,25,0,0.0,0,0.0,1,8
+memory-efficient-training-of-transformers-for-long-document-,single_agent,,0,0,,0,,0,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,full,llama3.2:3b,46,2,0.0435,0,0.0,0,6
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_falsifier,llama3.2:3b,27,3,0.1111,0,0.0,0,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,no_verifier,llama3.2:3b,26,2,0.0769,0,0.0,0,4
+time-aware-graph-retrieval-augmented-generation-for-multi-ho,single_agent,,0,0,,0,,0,4

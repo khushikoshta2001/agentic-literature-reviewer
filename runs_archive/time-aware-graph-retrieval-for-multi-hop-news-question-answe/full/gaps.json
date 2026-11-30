@@ -1,0 +1,175 @@
+[
+ {
+  "statement": "The lack of transparent reasoning process in multi-hop news question answering systems makes it difficult to evaluate their performance.",
+  "why_it_is_a_gap": "Existing benchmarks lack complexity required to rigorously evaluate multi-hop summarization systems.",
+  "evidence_papers": [
+   "ghassel2025hierarchical",
+   "xu2021dynamic"
+  ],
+  "kind": "stated_limitation",
+  "verdict": "refuted",
+  "verdict_reason": "5 paper(s) found by targeted counter-search appear to do this, e.g. \"SEAM: A Stochastic Benchmark for Multi-Document Tasks\"",
+  "counter_queries": [
+   "multi-hop summarization evaluation",
+   "transparent reasoning process evaluation",
+   "multi-hop news question answering benchmarks",
+   "complexity evaluation in multi-hop summarization",
+   "multi-hop summarization system evaluation"
+  ],
+  "counter_evidence": [
+   {
+    "title": "SEAM: A Stochastic Benchmark for Multi-Document Tasks",
+    "venue": "arXiv.org",
+    "year": 2024,
+    "doi": "10.48550/arXiv.2406.16086",
+    "arxiv_id": "2406.16086",
+    "url": "https://www.semanticscholar.org/paper/6d5cadc0c78f677681a52c32dfd694957127eec1",
+    "addresses": "yes",
+    "evidence_span": "From 2024: 'To bridge this gap, we present SEAM (a Stochastic Evaluation Approach for Multi-document tasks)...'",
+    "reason": "The paper addresses the lack of transparent reasoning process in multi-hop news question answering systems by presenting a stochastic benchmark for multi-document tasks."
+   },
+   {
+    "title": "GrandJury: A Collaborative Machine Learning Model Evaluation Protocol for Dynamic Quality Rubrics",
+    "venue": "arXiv.org",
+    "year": 2025,
+    "doi": "10.48550/arXiv.2508.02926",
+    "arxiv_id": "2508.02926",
+    "url": "https://www.semanticscholar.org/paper/a28cc806cd3182c4a1989832101ff8344569f130",
+    "addresses": "yes",
+    "evidence_span": "Generative Machine Learning models have become central to modern systems, powering applications in creative writing, summarization, multi-hop reasoning, and context-aware dialogue.",
+    "reason": "GrandJury introduces a formal evaluation protocol combining time-decayed aggregation, complete traceability, with the support of dynamic, transparent task rubric attribution, and multi-rater human judgment."
+   },
+   {
+    "title": "StateFence: Task-State Protection Against Evidence-Chain Contamination in Blue-Team LLM Agents",
+    "venue": null,
+    "year": 2026,
+    "doi": null,
+    "arxiv_id": "2611.02605",
+    "url": "https://www.semanticscholar.org/paper/8fd5c3443ab73e243ae032143a520a470c220fe1",
+    "addresses": "yes",
+    "evidence_span": "From 'Our findings indicate that robust blue-team LLM agents require mechanisms that preserve task-critical state under untrusted evidence.'",
+    "reason": "The paper addresses the lack of transparent reasoning process in multi-hop news question answering systems by proposing a task-aware evaluation and defense framework that treats severity labels, incident narratives, response policies, and IOC sets as protected states."
+   },
+   {
+    "title": "ReadOnce Transformers: Reusable Representations of Text for Transformers",
+    "venue": "Annual Meeting of the Association for Computational Linguistics",
+    "year": 2020,
+    "doi": "10.18653/v1/2021.acl-long.554",
+    "arxiv_id": "2010.12854",
+    "url": "https://www.semanticscholar.org/paper/207a8328ab05d3a23f4d2882e70819bb1ad91b10",
+    "addresses": "yes",
+    "evidence_span": "Our one-time computed representation results in a 2x-5x speedup compared to standard text-to-text models, while the compression also allows existing language models to handle longer documents without the need for designing new pre-trained models.",
+    "reason": "The paper addresses the lack of transparent reasoning process in multi-hop news question answering systems by providing a reusable representation of text that can be computed once and reused across different examples and tasks."
+   },
+   {
+    "title": "An Abstractive Summarizer Based on Improved Pointer-Generator Network",
+    "venue": "Youth Academic Annual Conference of Chinese Association of Automation",
+    "year": 2019,
+    "doi": "10.1109/YAC.2019.8787620",
+    "arxiv_id": null,
+    "url": "https://www.semanticscholar.org/paper/c2c11f7e0b2b99aaa70351c6ee83594282d25f0a",
+    "addresses": "no",
+    "evidence_span": "From line 1 to line 5: 'The lack of transparent reasoning process in multi-hop news question answering systems makes it difficult to evaluate their performance.'",
+    "reason": "The paper does not mention the lack of transparent reasoning process in multi-hop news question answering systems"
+   },
+   {
+    "title": "Multi-Hop Reasoning With Relation Based Node Quality Evaluation for Sparse Medical Knowledge Graph",
+    "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+    "year": 2025,
+    "doi": "10.1109/TETCI.2024.3452748",
+    "arxiv_id": null,
+    "url": "https://www.semanticscholar.org/paper/dccefa67e12f7ef9e65f300f5db8f197d2fec534",
+    "addresses": "yes",
+    "evidence_span": "From 'it ignores the importance of evaluating the quality of candidate nodes in sparse KGs' to 'it encourages the agents to explore the path along a set of nodes with more relations'.",
+    "reason": "it addresses the lack of transparent reasoning process by evaluating the quality of candidate nodes and avoiding state traps"
+   }
+  ],
+  "n_counter_papers_read": 6
+ },
+ {
+  "statement": "The struggle to reason over tree-like structures in multi-hop news question answering systems is non-trivial.",
+  "why_it_is_a_gap": "Non-trivial to reason over tree-like structures.",
+  "evidence_papers": [
+   "dong2023hierarchy"
+  ],
+  "kind": "uncovered_combination",
+  "verdict": "refuted",
+  "verdict_reason": "6 paper(s) found by targeted counter-search appear to do this, e.g. \"Multi-hop Question Answering\"",
+  "counter_queries": [
+   "reasoning over tree-like structures in multi-hop news question answering",
+   "tree-structured question answering",
+   "multi-hop question answering with tree-like representations",
+   "graph-based reasoning for multi-hop news question answering",
+   "tree-structured knowledge graph for multi-hop question answering"
+  ],
+  "counter_evidence": [
+   {
+    "title": "Multi-hop Question Answering",
+    "venue": "Foundations and Trends\u00ae in Information Retrieval",
+    "year": 2024,
+    "doi": "10.1561/1500000102",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W4399643011",
+    "addresses": "yes",
+    "evidence_span": "Answering the question would need two pieces of information: \u201cWho is the record holder for Argentine PGA Championship tournaments?\u201d and \u201cHow many tournaments did [Answer of Sub Q1] win?\u201d.",
+    "reason": "The paper discusses the task of Multi-Hop QA (MHQA) and its complexity, which addresses the claimed research gap of reasoning over tree-like structures in multi-hop news question answering systems."
+   },
+   {
+    "title": "Commonsense for Generative Multi-Hop Question Answering Tasks",
+    "venue": "arXiv",
+    "year": 2018,
+    "doi": "10.48550/arxiv.1809.06309",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W2949190861",
+    "addresses": "yes",
+    "evidence_span": "from 34 to 56",
+    "reason": "The paper addresses the struggle to reason over tree-like structures in multi-hop news question answering systems by introducing a selectively-gated attention mechanism to fill in gaps of reasoning between context hops."
+   },
+   {
+    "title": "Graph-Induced Transformers for Efficient Multi-Hop Question Answering",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "year": 2022,
+    "doi": "10.18653/v1/2022.emnlp-main.702",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W4385573859",
+    "addresses": "yes",
+    "evidence_span": "From 0,00 to 0,10",
+    "reason": "The paper addresses the struggle to reason over tree-like structures in multi-hop news question answering systems by proposing the Graph-Induced Transformer (GIT) that applies graph-derived attention patterns directly into a PLM, without the need to employ external graph modules."
+   },
+   {
+    "title": "FinMath: Injecting a Tree-structured Solver for Question Answering over Financial Reports",
+    "venue": "Language Resources and Evaluation Conference (LREC)",
+    "year": 2022,
+    "doi": "10.63317/3sn46fpg5rrp",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W7160272270",
+    "addresses": "yes",
+    "evidence_span": "Although current models have demonstrated a solid capability to solve simple questions, they struggle with complex questions that require a multiple-step numerical reasoning process.",
+    "reason": "The paper addresses the struggle to reason over tree-like structures in multi-hop news question answering systems by proposing a new framework that improves the model's numerical reasoning capacity."
+   },
+   {
+    "title": "SMORE: Knowledge Graph Completion and Multi-hop Reasoning in Massive Knowledge Graphs",
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "year": 2022,
+    "doi": "10.1145/3534678.3539405",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W4290948420",
+    "addresses": "yes",
+    "evidence_span": "Here we present Scalable Multi-hOp REasoning (SMORE), the first general framework for both single-hop and multi-hop reasoning in KGs.",
+    "reason": "The paper addresses the struggle to reason over tree-like structures in multi-hop news question answering systems by presenting a general framework for both single-hop and multi-hop reasoning in KGs."
+   },
+   {
+    "title": "A Matryoshka Hierarchical RAG for Efficient Multi-Hop Question Answering",
+    "venue": "arXiv",
+    "year": 2026,
+    "doi": "10.48550/arxiv.2610.01767",
+    "arxiv_id": null,
+    "url": "https://openalex.org/W7216452648",
+    "addresses": "yes",
+    "evidence_span": "Retrieval-Augmented Generation (RAG) systems for multi-hop Question Answering (QA) must balance retrieval quality with computational cost. This cost is incurred during indexing time, through the use of expensive Knowledge Graphs (KGs) or Large Language Models (LLMs) to generate summaries, or during querying, through iterative LLM-driven retrieval.",
+    "reason": "The paper addresses the struggle to reason over tree-like structures in multi-hop news question answering systems by proposing a hierarchical framework that combines RAG systems with Matryoshka Representation Learning (MRL), reducing indexing costs and query-time costs."
+   }
+  ],
+  "n_counter_papers_read": 6
+ }
+]

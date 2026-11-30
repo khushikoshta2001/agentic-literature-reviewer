@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3974.17it/s]
+[1mBertModel LOAD REPORT[0m from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+23:03:03 time-aware-graph-retrieval-for-multi-hop-news-question-answe/full: starting
+23:11:20 time-aware-graph-retrieval-for-multi-hop-news-question-answe/full: {"verification": {"before": {"n_citations": 6, "citation_existence_rate": 1.0, "n_claims": 12, "claim_grounding_rate": 1.0}, "after": {"n_citations": 6, "citation_existence_rate": 1.0, "n_claims": 12, "claim_grounding_rate": 1.0}, "repair_rounds": 0}, "n_papers_read": 6, "n_gaps": 2, "gap_verdicts": {"refuted": 2}}
+23:11:20 wrote /home/iiti/khushi_phd/agentic-literature-reviewer/results/results.md
+23:11:20 done in 507.0s
